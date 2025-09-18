@@ -11,4 +11,4 @@ Hey there! I'm Umar, a final-year student at Sagar Institute of Research & Techn
 
 -Open to collaborations, internships & freelance gigs
 
--Reach me at: umarrehankhan2@gmail.com | Connect: umar-rehan-khan
+-Reach me at: umarrehankhan2@gmail.com | LinkedIn: umar-rehan-khan
