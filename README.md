@@ -1,5 +1,5 @@
 B.Tech | AIML Student | Passionate about ML, CV & Full-Stack Projects
-Hey there! I'm Umar, a final-year student at Sagar Institute of Research & Technology, Bhopal. I build practical, real-world projects using Python, OpenCV, TensorFlow, Streamlit, and Firebase — turning ideas into GitHub gold.
+Hey there! I'm Umar, a graduate student of Sagar Institute of Research & Technology, Bhopal. I build practical, real-world projects using Python, OpenCV, TensorFlow, Streamlit, and Firebase — turning ideas into GitHub gold.
 
 -Focused on Machine Learning, Computer Vision & Data-Driven Applications
 
